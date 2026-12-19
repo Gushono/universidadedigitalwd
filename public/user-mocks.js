@@ -414,6 +414,182 @@ const USER_MOCKS = {
             }
         ]
     },
+    'tayna.santos@aluno.wyden.edu.br': {
+        id: 'student_tayna',
+        name: 'Tayna Santos',
+        email: 'tayna.santos@aluno.wyden.edu.br',
+        matricula: '202401067824',
+        curso: 'Marketing',
+        periodo: '4º Semestre',
+        campus: 'São Paulo - Vila Mariana',
+        situacao: 'Ativo',
+        cr: '9.3',
+        cargaHoraria: '1280 / 3.200 horas',
+        dataNascimento: '05/01/2001',
+        telefone: '(11) 94567-8901',
+        tipoSanguineo: 'B+',
+        numeroCarteirinha: 'WYD2401678240001',
+        formaIngresso: 'Transferência Externa',
+        turno: 'Noturno',
+        type: 'student',
+        hasPhoto: true,
+        photoPath: `${PHOTOS_BASE_URL}/tayna-santos.jpg`,
+        disciplinas: [
+            {
+                codigo: 'MKT401',
+                nome: 'Marketing Digital',
+                creditos: 4,
+                nota: 9.8,
+                situacao: 'Aprovado'
+            },
+            {
+                codigo: 'COM301',
+                nome: 'Comunicação Integrada',
+                creditos: 4,
+                nota: 9.1,
+                situacao: 'Aprovado'
+            },
+            {
+                codigo: 'PSI201',
+                nome: 'Psicologia do Consumidor',
+                creditos: 4,
+                nota: null,
+                situacao: 'Em Andamento'
+            },
+            {
+                codigo: 'EST301',
+                nome: 'Pesquisa de Mercado',
+                creditos: 4,
+                nota: null,
+                situacao: 'Em Andamento'
+            },
+            {
+                codigo: 'ADM301',
+                nome: 'Gestão de Marcas',
+                creditos: 4,
+                nota: null,
+                situacao: 'Em Andamento'
+            }
+        ]
+    },
+     'matheus.henrique@aluno.wyden.edu.br': {
+        id: 'student_matheus',
+        name: 'Matheus Henrique Corrêa Prates',
+        email: 'matheus.henrique@aluno.wyden.edu.br',
+        matricula: '202401092302',
+        curso: 'Administração',
+        periodo: '4º Semestre',
+        campus: 'São Paulo - Vila Mariana',
+        situacao: 'Ativo',
+        cr: '8.6',
+        cargaHoraria: '1280 / 3.200 horas',
+        rg: '49.163.769-X',
+        dataNascimento: '13/02/2001',
+        telefone: '(19) 98970-4787',
+        tipoSanguineo: 'A+',
+        numeroCarteirinha: 'WYD2401923010001',
+        formaIngresso: 'ENEM 2024.1',
+        turno: 'Noturno',
+        type: 'student',
+        hasPhoto: true,
+        photoPath: `${PHOTOS_BASE_URL}/matheus-henrique.jpg`,
+        disciplinas: [
+            {
+                codigo: 'ADM401',
+                nome: 'Gestão de Pessoas',
+                creditos: 4,
+                nota: 9.0,
+                situacao: 'Aprovado'
+            },
+            {
+                codigo: 'ADM402',
+                nome: 'Finanças Corporativas',
+                creditos: 4,
+                nota: 8.2,
+                situacao: 'Aprovado'
+            },
+            {
+                codigo: 'ADM403',
+                nome: 'Marketing Estratégico',
+                creditos: 3,
+                nota: null,
+                situacao: 'Em Andamento'
+            },
+            {
+                codigo: 'ADM404',
+                nome: 'Empreendedorismo',
+                creditos: 3,
+                nota: null,
+                situacao: 'Em Andamento'
+            },
+            {
+                codigo: 'ADM405',
+                nome: 'Direito Empresarial',
+                creditos: 2,
+                nota: null,
+                situacao: 'Em Andamento'
+            }
+        ]
+    },
+    'daniel.bersi@aluno.wyden.edu.br': {
+        id: 'student_daniel',
+        name: 'Daniel Bersi',
+        email: 'daniel.bersi@aluno.wyden.edu.br',
+        matricula: '202401067823',
+        curso: 'Marketing',
+        periodo: '4º Semestre',
+        campus: 'São Paulo - Vila Mariana',
+        situacao: 'Ativo',
+        cr: '9.3',
+        cargaHoraria: '1280 / 3.200 horas',
+        rg: '32.165.498-7',
+        dataNascimento: '05/01/2001',
+        telefone: '(11) 94567-8901',
+        tipoSanguineo: 'B+',
+        numeroCarteirinha: 'WYD2401678230001',
+        formaIngresso: 'Transferência Externa',
+        turno: 'Noturno',
+        type: 'student',
+        hasPhoto: true,
+        photoPath: `${PHOTOS_BASE_URL}/daniel-bersi.jpg`,
+        disciplinas: [
+            {
+                codigo: 'MKT401',
+                nome: 'Marketing Digital',
+                creditos: 4,
+                nota: 9.8,
+                situacao: 'Aprovado'
+            },
+            {
+                codigo: 'COM301',
+                nome: 'Comunicação Integrada',
+                creditos: 4,
+                nota: 9.1,
+                situacao: 'Aprovado'
+            },
+            {
+                codigo: 'PSI201',
+                nome: 'Psicologia do Consumidor',
+                creditos: 4,
+                nota: null,
+                situacao: 'Em Andamento'
+            },
+            {
+                codigo: 'EST301',
+                nome: 'Pesquisa de Mercado',
+                creditos: 4,
+                nota: null,
+                situacao: 'Em Andamento'
+            },
+            {
+                codigo: 'ADM301',
+                nome: 'Gestão de Marcas',
+                creditos: 4,
+                nota: null,
+                situacao: 'Em Andamento'
+            }
+        ]
+    },
 
     // Eduardo Henrique
     'eduardo.henrique@aluno.wyden.edu.br': {
@@ -723,6 +899,7 @@ const USER_MOCKS = {
     },
 
     // ── FIM DAS NOVAS USUÁRIAS ──────────────────────────────────────────────────
+
 
     // Professor exemplo
     'maria.santos@wyden.edu.br': {
